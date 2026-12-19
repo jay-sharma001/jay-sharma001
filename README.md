@@ -1,21 +1,37 @@
+<p align="center">
+  <img src="assets/identity.gif" alt="Jay Sharma | Computer Science and Cybersecurity | animated orbital systems visualization" width="100%">
+</p>
+
 # Jay Sharma
 
-**Computer Science student · Cybersecurity · Interactive educational software**
+**Computer Science student · Cybersecurity · Networks & Systems**
 
-I explore how computer systems work, how security risks emerge, and how interactive simulations can make technical concepts easier to understand. I build AI-assisted projects with an emphasis on thoughtful design, practical learning, and responsible cybersecurity awareness.
-
-## Selected projects
-
-| Project | Focus | Explore |
-| --- | --- | --- |
-| **PhisPlay** | Cybersecurity awareness through interactive scenarios and decision-making | [Experience](https://phisplay.vercel.app/) · [Repository](https://github.com/jay-sharma001/PHISPLAY) |
-| **Packet Pulse** | Visual networking experiments and protocol simulations | [Simulator](https://packet-pulse-psi.vercel.app/) · [Repository](https://github.com/jay-sharma001/packet-pulse) |
-| **Kernel Pulse** | Operating systems, CPU scheduling, memory and process management | [Simulator](https://kernel-pulse-omega.vercel.app/) · [Repository](https://github.com/jay-sharma001/kernel-pulse) |
-| **Reverty** | Interactive memory and logic game | [Repository](https://github.com/jay-sharma001/Reverty) |
-| **ModelForge Studio** | Machine learning experimentation and visualization | [Repository](https://github.com/jay-sharma001/modelforge-studio) |
-
-## Find me
+I explore how complex technology works and build interactive, AI-assisted experiences that make it easier to understand. My work brings together cybersecurity awareness, networking, operating systems, and thoughtful interface design.
 
 [LinkedIn](https://www.linkedin.com/in/jay-sharma-1a11882b5/) · [DEV Community](https://dev.to/jay_sharma_87206b67c3ed8d) · [Medium](https://medium.com/@jaysharma99978)
 
-Currently studying Computer Science and developing projects that make complex technology more approachable.
+## Featured experience
+
+[![PhisPlay — animated cybersecurity decision-flow illustration](assets/phisplay.gif)](https://phisplay.vercel.app/)
+
+**PhisPlay** turns cybersecurity awareness into a series of interactive experiences, where decisions reveal the consequences of social engineering and digital threats.
+
+[Enter PhisPlay](https://phisplay.vercel.app/) · [Explore the source](https://github.com/jay-sharma001/PHISPLAY)
+
+## Explore my work
+
+| **Packet Pulse** | **Kernel Pulse** |
+| :--- | :--- |
+| [![Packet Pulse — network topology illustration](assets/packet.png)](https://packet-pulse-psi.vercel.app/) | [![Kernel Pulse — processor scheduling timeline illustration](assets/kernel.png)](https://kernel-pulse-omega.vercel.app/) |
+| Explore network protocols, packet movement and routing through visual experiments. | Explore processes, CPU scheduling, memory and operating system behavior through simulation. |
+| [Live simulator](https://packet-pulse-psi.vercel.app/) · [Source](https://github.com/jay-sharma001/packet-pulse) | [Live simulator](https://kernel-pulse-omega.vercel.app/) · [Source](https://github.com/jay-sharma001/kernel-pulse) |
+
+- [**Reverty**](https://github.com/jay-sharma001/Reverty) — interactive memory and logic game.
+- [**ModelForge Studio**](https://github.com/jay-sharma001/modelforge-studio) — machine learning experimentation and visualization.
+
+## Areas of interest
+
+**Cybersecurity:** social engineering, threat awareness, and digital forensics.  
+**Networking:** network architecture, packet flow, and protocol behavior.  
+**Computer systems:** operating systems, process management, and practical simulations.
+
